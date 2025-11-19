@@ -1,0 +1,674 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    color: #2f2f2f;
+    background-color: #ffffff;
+    overflow-x: hidden;
+}
+header nav{
+    position: fixed;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 150px;
+    justify-content: space-between;
+    padding: 0px 25px;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+header nav img{
+    width: 140px;
+    height: 140px;
+}
+header nav ul{
+    list-style-type: none;
+    width: 1000px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: 24px;
+}
+header nav ul a{
+    text-decoration: none;
+    color: rgb(206, 191, 191);
+}
+
+.hero
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background-image: url('Onsite-2/images/home_bg.jpeg');
+    background-size: cover;
+    width: 100%;
+    height: 90vh;
+}
+.hero .overlay{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+.hero .overlay h1{
+    font-size: 46px;
+    color: white;
+    margin: 0;
+}
+.hero .overlay h1 span {
+    color: rgb(236, 201, 75);
+}
+.hero .overlay p{
+    color: white;
+    font-size: 20px;
+}
+.hero .overlay button{
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    border-radius: 20px;
+    font-size: 20px;
+    padding: 20px;
+}
+.about{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.about h2{
+    font-size: 48px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+.about p {
+    word-spacing: 5px;
+    letter-spacing: 3px;
+}
+.about .content{
+    margin: 30px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    column-gap: 50px;
+}
+.about .content img{
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 70%;
+}   
+.about .content .description{
+    padding: 10px;
+    margin:40px;
+    font-size: 26px;
+}
+.about .content .description p{
+    margin: 10px;
+}
+.about .content .description button{
+    margin: 10px;
+    padding: 20px;
+    font-size: 18px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 25px;
+}
+.specials{
+    background-image: url("Onsite-2/images/offer-background.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+    background-color: black;
+    height: 90%;
+}
+.specials h2{
+    text-align: center;
+    font-size: 48px;
+    color: rgb(236, 201, 75);
+    margin-bottom: 30px;
+}   
+.specials p{
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+.specials .container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+.specials .box{
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    width: 400px;
+}
+.specials .box img{
+    width: 300px;
+    border-radius: 10px;
+}
+.specials .box h3{
+    margin: 10px 0;
+    color: white;
+}
+.specials .box p{
+    color: white;
+}
+.specials .box del{
+    font-size: 12px;
+    color: white;
+    margin-top: -20px;
+}
+.specials .box span{
+    font-size: 24px;
+    color: rgb(236, 201, 75);
+    font-weight: 600;
+    margin-top: -20px;
+}
+.specials .black{
+    background-color: rgba(0, 0, 0, 0.7);
+    display: block;
+    width: 100%;
+    height: 100px;
+}
+.Menu{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #e4e4e4;
+}
+.Menu h2{
+    font-size: 48px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+.Menu p {
+    word-spacing: 5px;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+}
+.Menu button{
+    background-color: rgb(236, 201, 75);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 15px 30px;
+    font-size: 18px;
+    margin-top: 20px;
+    margin-bottom: 80px;
+    align-self: center;
+}
+.Menu .grid-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    padding: 20px;
+}
+.Menu .grid-container .item{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+.Menu .grid-container .item img{
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+}
+.Menu .grid-container .item .description .name-price{
+    display: flex;
+    justify-content: space-between;
+}
+.Menu .grid-container .item .description .name-price .price{
+    color: rgb(236, 201, 75);
+    font-size: 20px;
+    font-weight: 700;
+}
+.Menu .grid-container .item .description .name-price .name{
+    font-size: 20px;
+    font-weight: 600;
+}
+.Menu .grid-container .item .description hr{
+    border: none;
+    border-top: 1px dashed #c0bebe;
+    border-bottom: 1px dashed #c0bebe;
+    margin: 10px 0;
+}
+.schedule{
+    background-image: url("Onsite-2/images/daytime_bg.jpeg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    color: white;
+}
+.schedule div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.food-gallery{
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url("Onsite-2/images/offer-background.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.food-gallery h2{
+    font-size: 32px;
+    font-weight: 600;
+    color: white;
+}
+.food-gallery .gallery-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 100px;
+    gap: 50px;
+}
+.food-gallery .gallery-container img{
+    width: 300px;
+    height: 200px;
+    border-radius: 15px;
+}
+.registration{
+    padding: 30px;
+}
+.registration .registration-form-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.registration .registration-form-container .form-container form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 15px;
+}
+.registration .registration-form-container .Resturant-Data{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 15px;
+}
+.registration .registration-form-container .Resturant-Data .address h2{
+    margin-bottom: 20px;
+}
+.registration .registration-form-container .Resturant-Data .address p{
+    color: #b6afaf;
+}
+.registration .registration-form-container .Resturant-Data .working-hours h2{
+    margin-bottom: 20px;
+}
+.registration .registration-form-container .Resturant-Data .working-hours p{
+    color: #b6afaf;
+}
+.registration .registration-form-container .Resturant-Data .follow h2{
+    margin-bottom: 20px;
+}
+.registration .registration-form-container .form-container form input{
+    border: none;
+    background-color: #ccc;
+    padding: 15px;
+    width: 100%;
+}
+.registration .registration-form-container .form-container form textarea{
+    border: none;
+    background-color: #ccc;
+    padding: 15px;
+    width: 100%;
+    height: 80px;
+}
+.registration .registration-form-container .form-container form button{
+    background-color: rgb(236, 201, 75);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 15px 30px;
+    font-size: 18px;
+}
+footer{
+    background-color: rgb(85, 82, 82);
+    padding: 20px;
+    text-align: center;
+}
+footer p{
+    color: white;
+}
+@media (max-width: 1200px){
+    header nav{
+        height: 120px;
+        padding: 10px 40px;
+    }
+    header nav ul{
+        width: auto;
+        gap: 30px;
+        font-size: 20px;
+    }
+    .specials .container{
+        justify-content: center;
+        gap: 20px;
+    }
+    .Menu .grid-container{
+        gap: 30px;
+        padding: 20px 40px;
+    }
+}
+@media (max-width: 992px){
+    header nav{
+        height: 110px;
+        padding: 10px 25px;
+        background-color: rgba(0, 0, 0, 0.4);
+    }
+    header nav img{
+        width: 110px;
+        height: 110px;
+    }
+    header nav ul{
+        gap: 20px;
+        font-size: 18px;
+    }
+    .hero{
+        height: 80vh;
+    }
+    .hero .overlay{
+        height: 80vh;
+        gap: 35px;
+        padding: 0 40px;
+    }
+    .hero .overlay h1{
+        font-size: 40px;
+    }
+    .hero .overlay p{
+        font-size: 18px;
+    }
+    .about{
+        padding: 80px 40px;
+    }
+    .about .content{
+        column-gap: 30px;
+    }
+    .specials{
+        padding: 80px 40px 60px;
+    }
+    .Menu{
+        padding: 80px 40px;
+    }
+    .schedule{
+        padding: 60px 40px;
+    }
+    .food-gallery{
+        padding: 80px 40px;
+    }
+    .registration{
+        padding: 80px 40px;
+    }
+}
+@media (max-width: 768px){
+    header nav{
+        position: static;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+        height: auto;
+        padding: 20px 15px;
+        background-color: rgba(0, 0, 0, 0.85);
+    }
+    header nav img{
+        width: 90px;
+        height: 90px;
+    }
+    header nav ul{
+        width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        font-size: 16px;
+    }
+    header nav ul a{
+        padding: 6px 10px;
+    }
+    .hero{
+        height: auto;
+        min-height: 70vh;
+    }
+    .hero .overlay{
+        height: auto;
+        padding: 120px 24px 80px;
+        gap: 25px;
+    }
+    .hero .overlay h1{
+        font-size: 32px;
+        line-height: 1.3;
+    }
+    .hero .overlay p{
+        font-size: 16px;
+        max-width: 420px;
+    }
+    .hero .overlay button{
+        font-size: 16px;
+        padding: 15px 30px;
+        border-radius: 30px;
+    }
+    .about{
+        padding: 60px 20px;
+    }
+    .about h2{
+        font-size: 34px;
+        text-align: center;
+    }
+    .about p{
+        letter-spacing: 1.5px;
+        word-spacing: 3px;
+        text-align: center;
+    }
+    .about .content{
+        grid-template-columns: 1fr;
+        row-gap: 40px;
+        margin: 40px 0 0;
+    }
+    .about .content .description{
+        margin: 0;
+        padding: 0 10px;
+        font-size: 18px;
+        text-align: center;
+    }
+    .about .content .description p{
+        margin: 10px 0 20px;
+    }
+    .about .content .description button{
+        margin: 0 auto;
+    }
+    .about .content img{
+        margin-top: 0;
+        max-width: 80%;
+        justify-self: center;
+    }
+    .specials{
+        padding: 60px 20px 40px;
+    }
+    .specials h2{
+        font-size: 34px;
+    }
+    .specials p{
+        font-size: 16px;
+    }
+    .specials .container{
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .specials .box{
+        width: 100%;
+        max-width: 320px;
+        background-color: rgba(0, 0, 0, 0.65);
+    }
+    .specials .box img{
+        width: 220px;
+    }
+    .specials .black{
+        display: none;
+    }
+    .Menu{
+        padding: 60px 20px;
+    }
+    .Menu h2{
+        font-size: 34px;
+        text-align: center;
+    }
+    .Menu p{
+        text-align: center;
+        letter-spacing: 1px;
+    }
+    .Menu .grid-container{
+        grid-template-columns: 1fr;
+        gap: 25px;
+        width: 100%;
+        padding: 0;
+    }
+    .Menu .grid-container .item{
+        gap: 15px;
+        padding-bottom: 20px;
+        border-bottom: 1px dashed #c0bebe;
+        margin-bottom: 0;
+    }
+    .Menu .grid-container .item img{
+        width: 90px;
+        height: 90px;
+    }
+    .Menu button{
+        width: 80%;
+        max-width: 260px;
+    }
+    .schedule{
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+        padding: 60px 20px;
+    }
+    .schedule div{
+        gap: 10px;
+    }
+    .food-gallery{
+        padding: 60px 20px;
+    }
+    .food-gallery h2{
+        font-size: 30px;
+        text-align: center;
+    }
+    .food-gallery .gallery-container{
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-top: 40px;
+    }
+    .food-gallery .gallery-container img{
+        width: 100%;
+        height: auto;
+    }
+    .registration{
+        padding: 60px 20px;
+    }
+    .registration .registration-form-container{
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .registration .registration-form-container .Resturant-Data{
+        align-items: center;
+        text-align: center;
+    }
+    .registration .registration-form-container .form-container form{
+        width: 100%;
+    }
+    .registration .registration-form-container .form-container form button{
+        align-self: stretch;
+    }
+    footer{
+        padding: 30px 20px;
+    }
+    footer p{
+        font-size: 14px;
+    }
+}
+@media (max-width: 480px){
+    header nav ul{
+        gap: 8px;
+        font-size: 14px;
+    }
+    header nav ul a{
+        padding: 4px 8px;
+    }
+    .hero .overlay{
+        padding: 110px 16px 70px;
+    }
+    .hero .overlay h1{
+        font-size: 28px;
+    }
+    .hero .overlay p{
+        font-size: 15px;
+    }
+    .hero .overlay button{
+        width: 100%;
+        padding: 15px;
+    }
+    .about h2{
+        font-size: 30px;
+    }
+    .about .content .description{
+        font-size: 16px;
+    }
+    .specials h2{
+        font-size: 30px;
+    }
+    .specials .box img{
+        width: 180px;
+    }
+    .Menu h2{
+        font-size: 30px;
+    }
+    .Menu .grid-container .item{
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+    .Menu .grid-container .item .description{
+        width: 100%;
+    }
+    .Menu .grid-container .item .description .name-price{
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+    }
+    .registration .registration-form-container .form-container form input,
+    .registration .registration-form-container .form-container form textarea{
+        padding: 12px;
+    }
+    footer p{
+        font-size: 13px;
+    }
+}
